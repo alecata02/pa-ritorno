@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Personal Accountant</title>
+<style>
+  body { font: 17px -apple-system, system-ui, sans-serif; display: grid; place-items: center; min-height: 90vh; margin: 0; }
+  a { color: #fff; background: #111; padding: 14px 28px; border-radius: 999px; text-decoration: none; }
+</style>
+</head>
+<body>
+<a id="torna" href="personalaccountant://banca">Torna all'app</a>
+<script>
+  // Passa all'app la risposta della banca (code e state), senza salvarla da nessuna parte.
+  var target = "personalaccountant://banca" + location.search;
+  document.getElementById("torna").href = target;
+  location.replace(target);
+</script>
+</body>
+</html>
